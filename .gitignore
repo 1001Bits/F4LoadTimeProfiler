@@ -1,0 +1,9 @@
+build/
+build_min/
+*.user
+*.suo
+.vs/
+CMakeSettings.json
+test/test_resolve.exe
+test/test_resolve.obj
+test/fmt2_test.bin
